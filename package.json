@@ -1,0 +1,14 @@
+{
+  "name": "demo-day-judging-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Live Demo Day judging on iPads: judges score with a rubric, one person runs the lineup, results by average score. Data in one Google Sheet.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "demo": "DEMO=1 node scripts/dev.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node tests/flow.mjs && node tests/sheets.mjs"
+  }
+}

@@ -1,0 +1,237 @@
+{
+ "Settings": [
+  [
+   "Setting",
+   "Value"
+  ],
+  [
+   "Event title",
+   "Demo Day"
+  ],
+  [
+   "Event date",
+   "2027-02-14"
+  ],
+  [
+   "Time zone offset",
+   "+05:30"
+  ],
+  [
+   "Big screen welcome",
+   "Welcome to"
+  ],
+  [
+   "Big screen headline",
+   "Demo Day"
+  ],
+  [
+   "Organiser name",
+   "The organisers"
+  ],
+  [
+   "Photo style",
+   "Round"
+  ],
+  [
+   "Stage clock",
+   "Pitch 7, Buffer 3, Q&A 5"
+  ],
+  [
+   "Links version",
+   "1"
+  ],
+  [
+   "Announced",
+   ""
+  ],
+  [
+   "Closed",
+   "No"
+  ]
+ ],
+ "Judges": [
+  [
+   "ID",
+   "Name",
+   "Photo"
+  ],
+  [
+   "asha",
+   "Asha Rao",
+   ""
+  ],
+  [
+   "vikram",
+   "Vikram Shah",
+   ""
+  ],
+  [
+   "meera",
+   "Meera Iyer",
+   ""
+  ],
+  [
+   "karan",
+   "Karan Mehta",
+   ""
+  ]
+ ],
+ "Rubric": [
+  [
+   "ID",
+   "Name",
+   "Short name",
+   "What is judged",
+   "What a 5 looks like"
+  ],
+  [
+   "s1",
+   "Preparedness",
+   "Prep",
+   "How well the team presents and defends the pitch: clarity, structure, time use, Q&A handling, quality of materials.",
+   "Crisp, rehearsed pitch; confident, specific answers; polished supporting material."
+  ],
+  [
+   "s2",
+   "Problem & Customer Understanding",
+   "Problem",
+   "Whether the team has identified a real, specific problem and knows exactly who feels it and why current alternatives fall short.",
+   "Sharp problem statement; named customer segment; evidence from real conversations with potential customers."
+  ],
+  [
+   "s3",
+   "Product–Market Fit",
+   "PMF",
+   "How convincingly the proposed solution maps to that problem and market; whether demand signals suggest people would actually want/pay for it.",
+   "Clear solution-to-problem match; credible early demand signals (interest, signups, LOIs, pre-orders)."
+  ],
+  [
+   "s4",
+   "Validation & Prototype Progress",
+   "Validation",
+   "What the team has concretely tested or built in the 2 weeks: experiments run, assumptions tested, prototype quality, learning speed.",
+   "Working prototype or tested mock-up; documented experiments; clear next build steps."
+  ],
+  [
+   "s5",
+   "Founder–Product Fit",
+   "Founder fit",
+   "Whether this team is the right team for this idea: relevant skills, insight into the domain, commitment, team chemistry.",
+   "Founders have direct experience or an unfair advantage in this space; complementary roles; obvious drive."
+  ]
+ ],
+ "Startups": [
+  [
+   "ID",
+   "Name",
+   "One-liner",
+   "Founder 1",
+   "Founder 1 photo",
+   "Founder 1 LinkedIn",
+   "Founder 2",
+   "Founder 2 photo",
+   "Founder 2 LinkedIn",
+   "Founder 3",
+   "Founder 3 photo",
+   "Founder 3 LinkedIn",
+   "Deck",
+   "One pager"
+  ],
+  [
+   "kitchenos",
+   "KitchenOS",
+   "Inventory and reorders for cloud kitchens, run from WhatsApp.",
+   "Rohan Das",
+   "",
+   "",
+   "Isha Kapoor",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "tutorloop",
+   "TutorLoop",
+   "Weekly progress reports that make parents renew tuition.",
+   "Neha Sharma",
+   "",
+   "",
+   "Arjun Rao",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "threadback",
+   "Threadback",
+   "Resale for school uniforms, collected at the gate.",
+   "Priya Nair",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "shiftly",
+   "Shiftly",
+   "Same-day staff for events, verified in 10 minutes.",
+   "Kabir Singh",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "greenledger",
+   "GreenLedger",
+   "Carbon reports for small exporters, from their electricity bills.",
+   "Ananya Gupta",
+   "",
+   "",
+   "Dev Patel",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "pawpal",
+   "PawPal",
+   "Vet visits at home for pets in gated societies.",
+   "Tara Menon",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ ]
+}
